@@ -8,9 +8,9 @@ API_URL = "https://max.ru"
 DATA_FILE = "family_data.json"
 
 ROLES = {
-    "mom": "Мама",
-    "dad": "Папа",
-    "sister": "Сестра",
+    "mom": "Ирина",
+    "dad": "Руслан",
+    "sister": "Милана",
     "me": "Максим"
 }
 
