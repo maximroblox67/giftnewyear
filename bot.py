@@ -5,7 +5,7 @@ from maxapi import Bot, Dispatcher, F
 from maxapi.types import MessageCreated, MessageCallback, CallbackButton
 from maxapi.utils.inline_keyboard import InlineKeyboardBuilder
 
-TOKEN = "f9LHodD0cOI7P9Vcd_4A9oKi3B1MQMWihZf9CjaBDDZq3scrsBsm85rsBAlH3nA2VhfxTCQ-YdcG2AhWV93O"
+TOKEN = os.getenv("BOT_TOKEN")
 DATA_FILE = "family_data.json"
 
 ROLES = {
