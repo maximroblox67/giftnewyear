@@ -4,7 +4,7 @@ import os
 import aiohttp
 
 TOKEN = os.getenv("BOT_TOKEN")
-API_URL = "https://max.ru"
+API_URL = "https://platform-api2.max.ru"
 DATA_FILE = "family_data.json"
 
 ROLES = {
@@ -235,7 +235,7 @@ async def handle_update(session, upd):
 async def main():
     marker = None
     print("Бот запущен...")
-    async with aiohttp.ClientSession() as session:
+    async with aiohttp.ClientSession(connector=aiohttp.TCPConnector(ssl=False)) as session:
         # Отключаем вебхук на всякий случай
         await api_request(session, "DELETE", "/subscriptions")
         while True:
